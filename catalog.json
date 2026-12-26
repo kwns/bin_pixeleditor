@@ -1,11 +1,11 @@
 {
-  "version": "2026-12-22T13:53:25.7447189Z",
+  "version": "2026-12-26T14:09:37.0450889Z",
   "rootPath": "PixelEditor",
   "files": [
     {
       "relativePath": "README.md",
-      "size": 53078,
-      "hash": "sha256-47edd871b4435faa61120617d5b2d582ddf65398ab0fae71eac4148f088f53dd",
+      "size": 53093,
+      "hash": "sha256-91334836b90a5325528c8fe8411c25a0f53c3fb293fbb6830552758345d86548",
       "zipEntryName": "README.md"
     },
     {
@@ -28,8 +28,8 @@
     },
     {
       "relativePath": "win-x64/D3DCompiler_47_cor3.dll",
-      "size": 4916840,
-      "hash": "sha256-a05d04a270f68c8c6d6ea2d23bebf8cd1d5453b26b5442fa54965f90f1c62082",
+      "size": 4753904,
+      "hash": "sha256-3e56c1a0867aa04cbca948b3664fcac5d51275865cd044a45a3fd6ce636ee914",
       "zipEntryName": "win-x64/D3DCompiler_47_cor3.dll"
     },
     {
@@ -45,6 +45,12 @@
       "zipEntryName": "win-x64/DirectML.dll"
     },
     {
+      "relativePath": "win-x64/ijwhost.dll",
+      "size": 121640,
+      "hash": "sha256-45224ce6ba66b16b7271b9db6f943cd1076f4e765955e5019cf4f87d736de1b2",
+      "zipEntryName": "win-x64/ijwhost.dll"
+    },
+    {
       "relativePath": "win-x64/Live2DCubismCore.dll",
       "size": 249800,
       "hash": "sha256-d883c00d114fdf6cef61f439feb23e02d000fdf683e092803010470b80dfaf09",
@@ -52,8 +58,8 @@
     },
     {
       "relativePath": "win-x64/Manual.html",
-      "size": 5124849,
-      "hash": "sha256-83b716d48d51595d17dbec43c9a6558fd658a09401faad5932bae521e10a4c78",
+      "size": 5148510,
+      "hash": "sha256-6aa9797ac4d952a5837e130b15bdb4750add9783b8e11d65ceaaa260d572f236",
       "zipEntryName": "win-x64/Manual.html"
     },
     {
@@ -118,8 +124,8 @@
     },
     {
       "relativePath": "win-x64/PenImc_cor3.dll",
-      "size": 157992,
-      "hash": "sha256-e1bcd85e177302a63f63b48a8f84e3686355f5058e559086a80844c1cf0f0466",
+      "size": 158544,
+      "hash": "sha256-0c435a59c83b01bad72629fef7a717387dd963ad495bb9a3d1ddc782329493e7",
       "zipEntryName": "win-x64/PenImc_cor3.dll"
     },
     {
@@ -136,8 +142,8 @@
     },
     {
       "relativePath": "win-x64/PixelEditor.App.exe",
-      "size": 160177091,
-      "hash": "sha256-b4c2ee1d1402b8cd182392e18884e789d8940e7cda14e02f7689cb45d71379d8",
+      "size": 180849434,
+      "hash": "sha256-b37221e3712bacf1cf0d4b1832d528da80689cd6b9ad3aebe1d9ae4def6690fd",
       "zipEntryName": "win-x64/PixelEditor.App.exe"
     },
     {
@@ -154,14 +160,14 @@
     },
     {
       "relativePath": "win-x64/PixelEditor.MCPServer.exe",
-      "size": 153238304,
-      "hash": "sha256-fcefb7d93683aa26803f29e36c4a203ecfebf9a2b99655a543bf9bd819547ba7",
+      "size": 201289561,
+      "hash": "sha256-f644ec786216ea38ddd2a9e7f6d422834d61476afd741241b05ac2038ccc9c46",
       "zipEntryName": "win-x64/PixelEditor.MCPServer.exe"
     },
     {
       "relativePath": "win-x64/PresentationNative_cor3.dll",
-      "size": 1237768,
-      "hash": "sha256-5de57dbc363e91b13791c24e5df76e1395b4256986de4c7844594ef809f7cbea",
+      "size": 1229648,
+      "hash": "sha256-60df3d225eb314900ed5f8b2f34672b695f5dc78bc6a7e84aaea4f7838233b8e",
       "zipEntryName": "win-x64/PresentationNative_cor3.dll"
     },
     {
@@ -196,8 +202,8 @@
     },
     {
       "relativePath": "win-x64/vcruntime140_cor3.dll",
-      "size": 119888,
-      "hash": "sha256-02c6aa0e6e624411a9f19b0360a7865ab15908e26024510e5c38a9c08362c35a",
+      "size": 178616,
+      "hash": "sha256-d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7",
       "zipEntryName": "win-x64/vcruntime140_cor3.dll"
     },
     {
@@ -244,8 +250,8 @@
     },
     {
       "relativePath": "win-x64/wpfgfx_cor3.dll",
-      "size": 1963816,
-      "hash": "sha256-5245476eed26c58e120dbad3cb138f8d7fac755836b611def109fee0d78aecb9",
+      "size": 1956136,
+      "hash": "sha256-015fb930e00c60afa4f9ade3230c7b5bec009c38cde5f404f580b3f62b246070",
       "zipEntryName": "win-x64/wpfgfx_cor3.dll"
     },
     {
@@ -580,8 +586,8 @@
     },
     {
       "relativePath": "win-x64/FairyTeachSidecar/D3DCompiler_47_cor3.dll",
-      "size": 4916840,
-      "hash": "sha256-a05d04a270f68c8c6d6ea2d23bebf8cd1d5453b26b5442fa54965f90f1c62082",
+      "size": 4753904,
+      "hash": "sha256-3e56c1a0867aa04cbca948b3664fcac5d51275865cd044a45a3fd6ce636ee914",
       "zipEntryName": "win-x64/FairyTeachSidecar/D3DCompiler_47_cor3.dll"
     },
     {
@@ -604,14 +610,14 @@
     },
     {
       "relativePath": "win-x64/FairyTeachSidecar/FairyTeachMock.dll",
-      "size": 68096,
-      "hash": "sha256-6573d165da384014fb0a5a72edc44546e63c608bfc407a4df0958a188d2a87b6",
+      "size": 67584,
+      "hash": "sha256-cbf2c3acc6ad1964d67bf2296f4ebed075a4331c00d31488f4f41dbca6ac1467",
       "zipEntryName": "win-x64/FairyTeachSidecar/FairyTeachMock.dll"
     },
     {
       "relativePath": "win-x64/FairyTeachSidecar/FairyTeachMock.exe",
-      "size": 144713266,
-      "hash": "sha256-d525dfb7033f3062d3bf146936cec1d18bbeeb600a76861c03947ef31ea0091a",
+      "size": 192716316,
+      "hash": "sha256-e24b30202eaee42da613646fe1a04dbb98ef9ff3b40b3dedadc0553b18ab76d5",
       "zipEntryName": "win-x64/FairyTeachSidecar/FairyTeachMock.exe"
     },
     {
@@ -631,6 +637,12 @@
       "size": 394552,
       "hash": "sha256-266d2ae85fff170eb2795b495b019264d5a0e1cbd7f3f1c6a9cfe0317928399f",
       "zipEntryName": "win-x64/FairyTeachSidecar/hostpolicy.dll"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/ijwhost.dll",
+      "size": 121640,
+      "hash": "sha256-45224ce6ba66b16b7271b9db6f943cd1076f4e765955e5019cf4f87d736de1b2",
+      "zipEntryName": "win-x64/FairyTeachSidecar/ijwhost.dll"
     },
     {
       "relativePath": "win-x64/FairyTeachSidecar/Microsoft.CSharp.dll",
@@ -730,8 +742,8 @@
     },
     {
       "relativePath": "win-x64/FairyTeachSidecar/PenImc_cor3.dll",
-      "size": 157992,
-      "hash": "sha256-e1bcd85e177302a63f63b48a8f84e3686355f5058e559086a80844c1cf0f0466",
+      "size": 158544,
+      "hash": "sha256-0c435a59c83b01bad72629fef7a717387dd963ad495bb9a3d1ddc782329493e7",
       "zipEntryName": "win-x64/FairyTeachSidecar/PenImc_cor3.dll"
     },
     {
@@ -814,8 +826,8 @@
     },
     {
       "relativePath": "win-x64/FairyTeachSidecar/PresentationNative_cor3.dll",
-      "size": 1237768,
-      "hash": "sha256-5de57dbc363e91b13791c24e5df76e1395b4256986de4c7844594ef809f7cbea",
+      "size": 1229648,
+      "hash": "sha256-60df3d225eb314900ed5f8b2f34672b695f5dc78bc6a7e84aaea4f7838233b8e",
       "zipEntryName": "win-x64/FairyTeachSidecar/PresentationNative_cor3.dll"
     },
     {
@@ -1966,8 +1978,8 @@
     },
     {
       "relativePath": "win-x64/FairyTeachSidecar/vcruntime140_cor3.dll",
-      "size": 119888,
-      "hash": "sha256-02c6aa0e6e624411a9f19b0360a7865ab15908e26024510e5c38a9c08362c35a",
+      "size": 178616,
+      "hash": "sha256-d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7",
       "zipEntryName": "win-x64/FairyTeachSidecar/vcruntime140_cor3.dll"
     },
     {
@@ -1984,8 +1996,8 @@
     },
     {
       "relativePath": "win-x64/FairyTeachSidecar/wpfgfx_cor3.dll",
-      "size": 1963816,
-      "hash": "sha256-5245476eed26c58e120dbad3cb138f8d7fac755836b611def109fee0d78aecb9",
+      "size": 1956136,
+      "hash": "sha256-015fb930e00c60afa4f9ade3230c7b5bec009c38cde5f404f580b3f62b246070",
       "zipEntryName": "win-x64/FairyTeachSidecar/wpfgfx_cor3.dll"
     },
     {
@@ -2428,8 +2440,8 @@
     },
     {
       "relativePath": "win-x64/MCPServer/PixelEditor.MCPServer.exe",
-      "size": 153238304,
-      "hash": "sha256-fcefb7d93683aa26803f29e36c4a203ecfebf9a2b99655a543bf9bd819547ba7",
+      "size": 201289561,
+      "hash": "sha256-f644ec786216ea38ddd2a9e7f6d422834d61476afd741241b05ac2038ccc9c46",
       "zipEntryName": "win-x64/MCPServer/PixelEditor.MCPServer.exe"
     },
     {
@@ -6418,20 +6430,20 @@
     },
     {
       "relativePath": "win-x64/FairyTeachSidecar/assets/dialogues/teach_dialogues.json",
-      "size": 232141,
-      "hash": "sha256-9513accd97ff4e4ee752278b28c477aab367b089cf843d7455fbc85a03ff9c74",
+      "size": 246575,
+      "hash": "sha256-c01a8a8585acf62d0a16a9aec1b4e1d337b58f67b0606d3aee008c32ab3e48b2",
       "zipEntryName": "win-x64/FairyTeachSidecar/assets/dialogues/teach_dialogues.json"
     },
     {
       "relativePath": "win-x64/FairyTeachSidecar/assets/dialogues/voice_bake_state.json",
-      "size": 70542,
-      "hash": "sha256-ab68959f7b144a9ddebd345f5f51a22a0e2a4f1fe9ecf43c3b0a637092a20e05",
+      "size": 74040,
+      "hash": "sha256-ef198539430da460fb7b3ea850b015489077e522f7ed32b5273019b2574954ef",
       "zipEntryName": "win-x64/FairyTeachSidecar/assets/dialogues/voice_bake_state.json"
     },
     {
       "relativePath": "win-x64/FairyTeachSidecar/assets/dialogues/voice_speech_manifest.json",
-      "size": 68420,
-      "hash": "sha256-04842812b1a6756bb185071e2fa56543d1489935ae12f0e0be93a2fcd4e3eec2",
+      "size": 72218,
+      "hash": "sha256-1a019fa07bddc5cd049e0e77551ebc48cad53258be6d1d35ebdb1a5aee2f04ab",
       "zipEntryName": "win-x64/FairyTeachSidecar/assets/dialogues/voice_speech_manifest.json"
     },
     {
@@ -6837,6 +6849,12 @@
       "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/Animation_AutoAligned_0.mp3"
     },
     {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/Animation_CopyCells_0.mp3",
+      "size": 25868,
+      "hash": "sha256-83b08d54c7c10012c3056433c7229ce6d10ab9fa861fd4d8335bcc33d7268aaa",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/Animation_CopyCells_0.mp3"
+    },
+    {
       "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/AppConnected_0.mp3",
       "size": 38732,
       "hash": "sha256-d17144c8623200ef981baec34021514e8300a853fb1ef929facdb145a77b7db9",
@@ -6897,10 +6915,28 @@
       "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/AppSettings_0.mp3"
     },
     {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/ChatPrompt_AcpAutoRun_0.mp3",
+      "size": 29900,
+      "hash": "sha256-e0d933de4c0881d70ecb13d9884c885d0d6e4ce56ef42ae99d2ee654f2cc5980",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/ChatPrompt_AcpAutoRun_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/ChatPrompt_AnimationBatchCorrection_0.mp3",
+      "size": 29804,
+      "hash": "sha256-73b6c38d9da1378cff68cf55556970935ca384000b48b3432d85d05548cfe222",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/ChatPrompt_AnimationBatchCorrection_0.mp3"
+    },
+    {
       "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/ChatPrompt_CopyRefImage_0.mp3",
       "size": 29228,
       "hash": "sha256-83bee88d4b4c60009b353c3f1d69568d8619f49827f0b1594ed2e1b406c78028",
       "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/ChatPrompt_CopyRefImage_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/ChatPrompt_HoleFillPatch_0.mp3",
+      "size": 29108,
+      "hash": "sha256-e936e218345291f73c5ebe08b279265ec04e43f6f39364cd12a9273311d65089",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/ChatPrompt_HoleFillPatch_0.mp3"
     },
     {
       "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/ChatPrompt_Open_0.mp3",
@@ -6913,6 +6949,24 @@
       "size": 20924,
       "hash": "sha256-a1a0311a94c21bb64a9566ae7ce1142ccb9243efd8e6301fa90af9ea6e32c6d1",
       "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/ChatPrompt_Publish_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/ChatPrompt_PuppetMotionEdit_0.mp3",
+      "size": 28268,
+      "hash": "sha256-9046c552e412bdc8cf314f799928f0da3e39c50e2fa06d6c87bdf3c91263c423",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/ChatPrompt_PuppetMotionEdit_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/ChatPrompt_PuppetMotionImport_0.mp3",
+      "size": 25388,
+      "hash": "sha256-0167afff7e42edecc3144b800a814894fa7b08d0092597e4c5bcd462bc8f5c9e",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/ChatPrompt_PuppetMotionImport_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/ChatPrompt_PuppetRigPatch_0.mp3",
+      "size": 31700,
+      "hash": "sha256-020f24d367f50c85d5375cb7bda0ba0a9727f7dde60e18be37f7ce63156afad4",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/ChatPrompt_PuppetRigPatch_0.mp3"
     },
     {
       "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/ChatPrompt_RefSegmentation_0.mp3",
@@ -7815,6 +7869,18 @@
       "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/Pattern_Merged_0.mp3"
     },
     {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/Pattern_Outline_Generated_0.mp3",
+      "size": 32540,
+      "hash": "sha256-9e025180b1e3971661d299c342590efd6f220d77289a954e48d43c2f8178fbc7",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/Pattern_Outline_Generated_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/Pattern_Outline_Separated_0.mp3",
+      "size": 29444,
+      "hash": "sha256-18201a2713e0c59fe3c2fa9aa1e63923acf51ccdb79172e9179b620de41219ec",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/Pattern_Outline_Separated_0.mp3"
+    },
+    {
       "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/Pattern_RegisteredPicked_0.mp3",
       "size": 35516,
       "hash": "sha256-f92a8f6cec36f77628984b5fe379a8706e5ddfe854690f6ff8fe0c481e89e7de",
@@ -7837,6 +7903,30 @@
       "size": 45812,
       "hash": "sha256-6308d5ee9c87f21d3bcf70615520b9d503983e61047ec7847443460be61cd1bc",
       "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/Pattern_Selected_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/Pattern_SoftBody_Baked_0.mp3",
+      "size": 27188,
+      "hash": "sha256-faf36739fccc939c915a84924e6c8764b01b0b30c276cacadaa89a3672be6afe",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/Pattern_SoftBody_Baked_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/Pattern_SoftBody_Configured_0.mp3",
+      "size": 31292,
+      "hash": "sha256-8f6f90272f010d2e22643863bcdf3405d58ff1fdb60f5849e2503c2b7238a9ed",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/Pattern_SoftBody_Configured_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/Pattern_SoftBody_Exported_0.mp3",
+      "size": 23180,
+      "hash": "sha256-a95fcbb25027c9e72b80ba6e84424ed9fcc9cb17ca841c846144cf8aaa49b39c",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/Pattern_SoftBody_Exported_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/Pattern_SoftBody_PinToggled_0.mp3",
+      "size": 21308,
+      "hash": "sha256-f6833f6aa85b8e6bb4f5a47db6ebed6e512856e918bf21c705bc9b6e397ebbc0",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/Pattern_SoftBody_PinToggled_0.mp3"
     },
     {
       "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/pen_size_changed_0.mp3",
@@ -7873,6 +7963,18 @@
       "size": 15020,
       "hash": "sha256-fafcd849c68892998b4874d9b386fd9f641458e7cce92e4126e0db53dbf1d51f",
       "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/Project_Save_1.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/Puppet_GroundPerspective_Adjusted_0.mp3",
+      "size": 29732,
+      "hash": "sha256-c974b159327e8cff39016773f9f97ea90d771b2f435a845dd285f46fd6f9f331",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/Puppet_GroundPerspective_Adjusted_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/Puppet_GroundPerspective_AutoEstimated_0.mp3",
+      "size": 30380,
+      "hash": "sha256-18ab971b1e206595116207884dfb0d789d6ee168251686b2914f31d05ee525e6",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/secretary/Puppet_GroundPerspective_AutoEstimated_0.mp3"
     },
     {
       "relativePath": "win-x64/FairyTeachSidecar/assets/voices/secretary/Puppet_JointCreatedFromPivot_0.mp3",
@@ -8475,6 +8577,12 @@
       "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Animation_AutoAligned_0.mp3"
     },
     {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Animation_CopyCells_0.mp3",
+      "size": 31292,
+      "hash": "sha256-00ae7e856c52c30cba8b3d024dfa5a66055a8cdd9d3fbd382d0ad5817eb3be2e",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Animation_CopyCells_0.mp3"
+    },
+    {
       "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/AppConnected_0.mp3",
       "size": 34028,
       "hash": "sha256-ccd7e8fc8d29bd9c13099e3966f82030aa7a38bca3c0ce86dbc2794ed5d13d72",
@@ -8535,10 +8643,28 @@
       "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/AppSettings_0.mp3"
     },
     {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/ChatPrompt_AcpAutoRun_0.mp3",
+      "size": 38756,
+      "hash": "sha256-c6e12ff44043b975b6c2d4ad1f8abee3cabc2b4d71fa5bcefe34727ce3b60f63",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/ChatPrompt_AcpAutoRun_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/ChatPrompt_AnimationBatchCorrection_0.mp3",
+      "size": 27068,
+      "hash": "sha256-ee9cbf7e745faa816844c53bd4686dbc615fb30ab70eba43b379e66c1e8e26a2",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/ChatPrompt_AnimationBatchCorrection_0.mp3"
+    },
+    {
       "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/ChatPrompt_CopyRefImage_0.mp3",
       "size": 25460,
       "hash": "sha256-51fd7f18a678f4a1f48f3b9a85c82a4969235e43e5ac9e9ef9e18ad153be0de6",
       "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/ChatPrompt_CopyRefImage_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/ChatPrompt_HoleFillPatch_0.mp3",
+      "size": 26804,
+      "hash": "sha256-20b943ac9dc751bb6644557dc0d8dbdce89d3baaf50ae8c3b05b6cfec05cda39",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/ChatPrompt_HoleFillPatch_0.mp3"
     },
     {
       "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/ChatPrompt_Open_0.mp3",
@@ -8551,6 +8677,24 @@
       "size": 20468,
       "hash": "sha256-24bfef2e9d9bb071cbcc6cf5ffb4fa2db98d4d2deeeb8546843e0dd5c3c56208",
       "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/ChatPrompt_Publish_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/ChatPrompt_PuppetMotionEdit_0.mp3",
+      "size": 27644,
+      "hash": "sha256-56490b883ad1dc5cd33e31cadc55e73873673002861c7d6a82bad7bbc4fd873e",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/ChatPrompt_PuppetMotionEdit_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/ChatPrompt_PuppetMotionImport_0.mp3",
+      "size": 26612,
+      "hash": "sha256-d07b68b0961357ee6b3e8433ae28c6052967b853cdf548e7860bb1f0ad9a8a97",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/ChatPrompt_PuppetMotionImport_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/ChatPrompt_PuppetRigPatch_0.mp3",
+      "size": 29588,
+      "hash": "sha256-07403dbe06f6519bf90144bccf99eedbb95621c47f26c19c7042e4983b17d4ef",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/ChatPrompt_PuppetRigPatch_0.mp3"
     },
     {
       "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/ChatPrompt_RefSegmentation_0.mp3",
@@ -9447,6 +9591,18 @@
       "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Pattern_Merged_0.mp3"
     },
     {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Pattern_Outline_Generated_0.mp3",
+      "size": 26612,
+      "hash": "sha256-5343394b9878bdffdd3975246e6ad2b1c5f4a64ebfc0831948229804f96a4cfa",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Pattern_Outline_Generated_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Pattern_Outline_Separated_0.mp3",
+      "size": 28028,
+      "hash": "sha256-33f16c1e9e64f10ebac1973bdae8737c7b783ce11444a58a80f28a8055ccb955",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Pattern_Outline_Separated_0.mp3"
+    },
+    {
       "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Pattern_RegisteredPicked_0.mp3",
       "size": 33572,
       "hash": "sha256-787667e18b2cf073357fb52996dfd2750871cfab7f7e2841f8676809fb95f84e",
@@ -9469,6 +9625,30 @@
       "size": 35252,
       "hash": "sha256-93fd6dd062e7d4a8015e17aa3a74b911335addd375614570bcc1fbf793c3989b",
       "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Pattern_Selected_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Pattern_SoftBody_Baked_0.mp3",
+      "size": 23780,
+      "hash": "sha256-365e40c6766944f1429f657c5fcb9158a283323ea6c492d401ef607334f1e67b",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Pattern_SoftBody_Baked_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Pattern_SoftBody_Configured_0.mp3",
+      "size": 27044,
+      "hash": "sha256-aa9108a106f5ac2ff9b1343c00b8a8e9f03bb3649a82d780cb3ee31070885992",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Pattern_SoftBody_Configured_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Pattern_SoftBody_Exported_0.mp3",
+      "size": 23132,
+      "hash": "sha256-cfc9904acdee295a385b994397d0a516360143c3704f2817e7bffdcc4f44d8e9",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Pattern_SoftBody_Exported_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Pattern_SoftBody_PinToggled_0.mp3",
+      "size": 20516,
+      "hash": "sha256-b87d4fe341f90867b8e8b315d2a61f90a922759b92e9f92fb23f6ffcb3eeb134",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Pattern_SoftBody_PinToggled_0.mp3"
     },
     {
       "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/pen_size_changed_0.mp3",
@@ -9505,6 +9685,18 @@
       "size": 19532,
       "hash": "sha256-26943b1ccdd2e48df17b7aa60479e116892d980c56f732d779375568f64def85",
       "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Project_Save_1.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Puppet_GroundPerspective_Adjusted_0.mp3",
+      "size": 27932,
+      "hash": "sha256-1b93d897b31219387da2788652948993a90af129ef406c917df3412922b961be",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Puppet_GroundPerspective_Adjusted_0.mp3"
+    },
+    {
+      "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Puppet_GroundPerspective_AutoEstimated_0.mp3",
+      "size": 28988,
+      "hash": "sha256-d2556cdd88e3e5105ba12be21ddf15f4f0ac940e5c15bd268fc17f5d1f9dd2fa",
+      "zipEntryName": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Puppet_GroundPerspective_AutoEstimated_0.mp3"
     },
     {
       "relativePath": "win-x64/FairyTeachSidecar/assets/voices/tomboy/Puppet_JointCreatedFromPivot_0.mp3",
@@ -10936,7 +11128,7 @@
       "size": 16777216,
       "offset": 0,
       "length": 16777216,
-      "hash": "sha256-95e8c592852f8b36334314c8f3efaa1a10ac944df87001d1249e520db8f21568",
+      "hash": "sha256-22caa9c915f7ffaf569cce5f7756b74c240cd5d09a4485f8b2bff4e7ee5bb714",
       "zipPartIndex": 0
     },
     {
@@ -10945,7 +11137,7 @@
       "size": 16777216,
       "offset": 16777216,
       "length": 16777216,
-      "hash": "sha256-e651498edd0766498b4c8dfe85f54ffdd6a6d1dcd6d5471ac464609116429e24",
+      "hash": "sha256-8ad8b0511a53608dc492af8525469c3487b97258bc252835b37d12e11b305dca",
       "zipPartIndex": 1
     },
     {
@@ -10954,7 +11146,7 @@
       "size": 16777216,
       "offset": 33554432,
       "length": 16777216,
-      "hash": "sha256-e56bd1678e6c8c8e84a7986c6b5b87d3c71d4be8079d2aa1e9892e527db51746",
+      "hash": "sha256-0516db7e747736c53fef18b90294c029486f55723eaddb84e6092a05075759d5",
       "zipPartIndex": 2
     },
     {
@@ -10963,7 +11155,7 @@
       "size": 16777216,
       "offset": 50331648,
       "length": 16777216,
-      "hash": "sha256-4e41b71af20843eb329f8c674805a77d1426c8d7e0660460def40e53fa80b433",
+      "hash": "sha256-adef2841cdd5c8cccab0dc5185b502e5a0e614f447688c381d31cb9383f5506d",
       "zipPartIndex": 3
     },
     {
@@ -10972,7 +11164,7 @@
       "size": 16777216,
       "offset": 67108864,
       "length": 16777216,
-      "hash": "sha256-9fb61dd8cc4311e27f385930f101e4b650f5731c6cfceb8797c67470b5d04e52",
+      "hash": "sha256-3e721eaca8bf14611f11393ffdf1e891b937f1f0fde14ad0af9ec926b539fb88",
       "zipPartIndex": 4
     },
     {
@@ -10981,7 +11173,7 @@
       "size": 16777216,
       "offset": 83886080,
       "length": 16777216,
-      "hash": "sha256-4665f008d58b58a434e52afabd56de5618bd2ecc1621356aa8f77b93d4a65a58",
+      "hash": "sha256-c9fec04e5127783b8a8c115be2ae991b46e551768701970116a1bb771cc45bf8",
       "zipPartIndex": 5
     },
     {
@@ -10990,7 +11182,7 @@
       "size": 16777216,
       "offset": 100663296,
       "length": 16777216,
-      "hash": "sha256-9b847415e1a94da8d1dc067d1c2d4fd152a28b76c45727db1e6aeea8826c5671",
+      "hash": "sha256-813600c921fa7a94188cb133288a2343d6e1975c87bc2a344ba9884924107a6b",
       "zipPartIndex": 6
     },
     {
@@ -10999,7 +11191,7 @@
       "size": 16777216,
       "offset": 117440512,
       "length": 16777216,
-      "hash": "sha256-30d658fe0d1bff5bb5a4ec669190ef6ed94ca405333ee2c51c511fb0ea225749",
+      "hash": "sha256-bfca38ef23f10556a37c91e863726faf6bb692841d507df0068e59192ed72d47",
       "zipPartIndex": 7
     },
     {
@@ -11008,7 +11200,7 @@
       "size": 16777216,
       "offset": 134217728,
       "length": 16777216,
-      "hash": "sha256-03f789d2b478c4df0fc49749c62836d3ade9915070ee98ea563ddf0c07da25fa",
+      "hash": "sha256-1de13804f8590125a47f8573fcb0c8a280bb1127d83de468f1c2fb9b7661d9c5",
       "zipPartIndex": 8
     },
     {
@@ -11017,7 +11209,7 @@
       "size": 16777216,
       "offset": 150994944,
       "length": 16777216,
-      "hash": "sha256-5e87fbc64e7e0bd6d8cb282b34bfa718b7d1db1bc3c512f7de05c97ec910de9f",
+      "hash": "sha256-3c0e9788f97289eea7304a77d3c592de0b4c32edbdb23479e818a8074830ddac",
       "zipPartIndex": 9
     },
     {
@@ -11026,7 +11218,7 @@
       "size": 16777216,
       "offset": 167772160,
       "length": 16777216,
-      "hash": "sha256-ee86bdc99ec1dc523ca0dab013d84354b50a2cf378b2e4e71b941b66c0b75a6d",
+      "hash": "sha256-347a9f8bb485a990ac686d8649ea8e318677c6486bae4db4ba1ff1453ab8cf2a",
       "zipPartIndex": 10
     },
     {
@@ -11035,7 +11227,7 @@
       "size": 16777216,
       "offset": 184549376,
       "length": 16777216,
-      "hash": "sha256-c5b617b195dd815bfd00bfc65846689369a60c24e272d75a3866c8e485dd360a",
+      "hash": "sha256-73979170d0fac2b46ead921504ece2542685a35c3efeb3e6e8255a205a917724",
       "zipPartIndex": 11
     },
     {
@@ -11044,7 +11236,7 @@
       "size": 16777216,
       "offset": 201326592,
       "length": 16777216,
-      "hash": "sha256-d4ee8abf56fe99f30b1f7bc2f39ba13e2bce19604eddaabc3ac763f6b02cc1f8",
+      "hash": "sha256-28599bf2c820d72cc2d9701465c67e06ed04542b86372414eceb08adb82e9bea",
       "zipPartIndex": 12
     },
     {
@@ -11053,7 +11245,7 @@
       "size": 16777216,
       "offset": 218103808,
       "length": 16777216,
-      "hash": "sha256-c733baec2a48223951ad5e1cbeb9ac44d080595f9bf74cc4394103627cd414ee",
+      "hash": "sha256-7674863e351075ecb59bc0bdfa5479be1693bd7ebee0e751af560a3b93dda1dd",
       "zipPartIndex": 13
     },
     {
@@ -11062,7 +11254,7 @@
       "size": 16777216,
       "offset": 234881024,
       "length": 16777216,
-      "hash": "sha256-88d7f208f05600213c2554c57b29a085736ee0a5c60844e14696f99e16969bac",
+      "hash": "sha256-31053407ce52a17c1a334d00f06dfcc6aa1310e7428c17bf059ffbc044eb3203",
       "zipPartIndex": 14
     },
     {
@@ -11071,7 +11263,7 @@
       "size": 16777216,
       "offset": 251658240,
       "length": 16777216,
-      "hash": "sha256-d23b3c1039a24f428bc27eb481ea8e33dac24fc8fb6162fba1caf333c93f482e",
+      "hash": "sha256-2b0924015e003761de59d9fbb474844a725ab6a8bb47360e2461928769545f93",
       "zipPartIndex": 15
     },
     {
@@ -11080,7 +11272,7 @@
       "size": 16777216,
       "offset": 268435456,
       "length": 16777216,
-      "hash": "sha256-bd1f9347e954f16e27cda61e854add7b8dda3bd60939a2fbb52d75ef7766c593",
+      "hash": "sha256-cc7f28c57fbe56c1261ae95d82d6221e5b61e98be078cb15cacb537a6e73450f",
       "zipPartIndex": 16
     },
     {
@@ -11089,7 +11281,7 @@
       "size": 16777216,
       "offset": 285212672,
       "length": 16777216,
-      "hash": "sha256-2fa974be2e8cd8fc340ce611eef93ca7563af6092bc0c5823bcea2a2bebe93a4",
+      "hash": "sha256-f487a1f72ab0add5e64ad57dba40c419bb55315fbf217506eb268a2c39022b1b",
       "zipPartIndex": 17
     },
     {
@@ -11098,7 +11290,7 @@
       "size": 16777216,
       "offset": 301989888,
       "length": 16777216,
-      "hash": "sha256-b83e910bdd9355df1a0566f1a5ea65ef8cdb4c26b47e5abf5d37df03ea74db12",
+      "hash": "sha256-b4bf6dcb387b3b8e3d1c870883afbf93a58e47fcc20005066fdc70e025e4cccb",
       "zipPartIndex": 18
     },
     {
@@ -11107,7 +11299,7 @@
       "size": 16777216,
       "offset": 318767104,
       "length": 16777216,
-      "hash": "sha256-af52bb416462d6c686fd97c62b2e9bbc67394aedbca031ad5a92cae14b53fc2c",
+      "hash": "sha256-2e7f239d6b7e9590fa359157f44c41597afdb4a4d908a2f1b08d90538b724ae1",
       "zipPartIndex": 19
     },
     {
@@ -11116,7 +11308,7 @@
       "size": 16777216,
       "offset": 335544320,
       "length": 16777216,
-      "hash": "sha256-4b0ce38e386e026b528581027a6b56b690ce0f6d6d07444aac7135a7f5abed6f",
+      "hash": "sha256-1b37caa80287e67cc340e141a347e39743c171b0ede8c8516a2b5f7ab5b3fa8f",
       "zipPartIndex": 20
     },
     {
@@ -11125,7 +11317,7 @@
       "size": 16777216,
       "offset": 352321536,
       "length": 16777216,
-      "hash": "sha256-d6511ec6adab327875067757502edc6598bbb1a1b7c8b4d781dfce4ac79c7305",
+      "hash": "sha256-e988e536375db60b2fd3689b0c1c22765f996ea7783cb7ab5fdd84cd210d1db6",
       "zipPartIndex": 21
     },
     {
@@ -11134,7 +11326,7 @@
       "size": 16777216,
       "offset": 369098752,
       "length": 16777216,
-      "hash": "sha256-97c8eb71a8b2af8a4b725383e616acf567d157135c303610bb70ae2fc25ceb3e",
+      "hash": "sha256-5179469b0e08c1fa0ac3d57e42f8e1311155acb2eff79a9a9304fefd5a7f7aea",
       "zipPartIndex": 22
     },
     {
@@ -11143,7 +11335,7 @@
       "size": 16777216,
       "offset": 385875968,
       "length": 16777216,
-      "hash": "sha256-c608d4ed716de9df13603b28b070614bfb56186959a41b81c9d519b0de28feda",
+      "hash": "sha256-d7655a95dde00e6d20c153df3b62696e06cc18c13337233282cb2b15488ebaa7",
       "zipPartIndex": 23
     },
     {
@@ -11152,7 +11344,7 @@
       "size": 16777216,
       "offset": 402653184,
       "length": 16777216,
-      "hash": "sha256-61abd70d527eae392e60a535e6231fa6f8bc41d2ef813a7858ad9042beb15ad4",
+      "hash": "sha256-ea256a38667bc4ff34e046efeecd54d68303100f9ee66f891e54147cec6600bd",
       "zipPartIndex": 24
     },
     {
@@ -11161,7 +11353,7 @@
       "size": 16777216,
       "offset": 419430400,
       "length": 16777216,
-      "hash": "sha256-be8dfa730c115f59cb6a5b8ff9cec1d42ec88a43307675a97a83f92d675a0ce1",
+      "hash": "sha256-be662da095558cd328e3828f6a42785a91c7dded25617d061e4b8e641e4a7c38",
       "zipPartIndex": 25
     },
     {
@@ -11170,7 +11362,7 @@
       "size": 16777216,
       "offset": 436207616,
       "length": 16777216,
-      "hash": "sha256-2bf32947dbef9f44b7b1df81b0539740ea3d67fb8be9c52e8685849d003d3e7a",
+      "hash": "sha256-956bc8d95617ff9dd0268297e9780421a08a803b84828466463d07842b03752f",
       "zipPartIndex": 26
     },
     {
@@ -11179,7 +11371,7 @@
       "size": 16777216,
       "offset": 452984832,
       "length": 16777216,
-      "hash": "sha256-3755bb4283dfc1dd9dcb86bb17ad1260da7e4767257c23f05c4c4abd3a39c05e",
+      "hash": "sha256-04e9cacd3f4110270e4d9eebac4b13ad1fe49f77d4ca86220874c33f744c41a2",
       "zipPartIndex": 27
     },
     {
@@ -11188,7 +11380,7 @@
       "size": 16777216,
       "offset": 469762048,
       "length": 16777216,
-      "hash": "sha256-6e0ca6a65f566f7618f5895413a8bd185969ac3e059c715688913efcb98420e1",
+      "hash": "sha256-776097f66bf4a6c4897aa27f520fa49cc772e4f627ca3535c579da6fcf53e838",
       "zipPartIndex": 28
     },
     {
@@ -11197,7 +11389,7 @@
       "size": 16777216,
       "offset": 486539264,
       "length": 16777216,
-      "hash": "sha256-bf6e0bf57ddd8ed53882354fd20a763188f24f1c97957894947288c958407e09",
+      "hash": "sha256-e1918d030d61af4749d1f84f2d0e66dffa36d0f561f27ef35485c6d7947d3aae",
       "zipPartIndex": 29
     },
     {
@@ -11206,7 +11398,7 @@
       "size": 16777216,
       "offset": 503316480,
       "length": 16777216,
-      "hash": "sha256-4df148bcb549eecda3f5a52852a5b2a1132bcfddb52d12c2246ef686da354f34",
+      "hash": "sha256-410e0053a15c5f72ef7b28251efe5e82ed3ae3c41f295e25bc56ba3dc94483f9",
       "zipPartIndex": 30
     },
     {
@@ -11215,7 +11407,7 @@
       "size": 16777216,
       "offset": 520093696,
       "length": 16777216,
-      "hash": "sha256-d225a359a5ba439b3235f0824006ce0868d4ec5a9ef608a8628f0898ecea5d7a",
+      "hash": "sha256-f485b582d81f832647151f9886a555a7191f250d90982593b3a949a7ec4e73c2",
       "zipPartIndex": 31
     },
     {
@@ -11224,7 +11416,7 @@
       "size": 16777216,
       "offset": 536870912,
       "length": 16777216,
-      "hash": "sha256-7b04521ef6da41fe7db9ee5e95c5614534ad3ada0e2ff85e0e1a2487ed1c9d49",
+      "hash": "sha256-5352078756e5b677541423e32411e33a867f6311847b5710829d069123233dd4",
       "zipPartIndex": 32
     },
     {
@@ -11233,7 +11425,7 @@
       "size": 16777216,
       "offset": 553648128,
       "length": 16777216,
-      "hash": "sha256-0a6aad7f93bbfbb92ea5630aed2429b5ef15d9819fa770849b3dddb702d246da",
+      "hash": "sha256-10285fee35c50ca6aa719ad4009d1adc76c53ad1b117ad16179d4cc7501e8a91",
       "zipPartIndex": 33
     },
     {
@@ -11242,7 +11434,7 @@
       "size": 16777216,
       "offset": 570425344,
       "length": 16777216,
-      "hash": "sha256-2417652aad27532563a510e7f94217fdfbc33273a4ceccc98589e3fee0138e42",
+      "hash": "sha256-e485e91f4be915577245d9f3c8a44da0a8051c674e9f885c235b0c610f0b404b",
       "zipPartIndex": 34
     },
     {
@@ -11251,7 +11443,7 @@
       "size": 16777216,
       "offset": 587202560,
       "length": 16777216,
-      "hash": "sha256-aab3eaa907cbb82f1dcd82abe607819c91a1faf8d22174289042d45ccbbf8ff1",
+      "hash": "sha256-9f52dfe3b37f739cad3d2663155150603437ed0d9618f2357474db5cb9c5c515",
       "zipPartIndex": 35
     },
     {
@@ -11260,7 +11452,7 @@
       "size": 16777216,
       "offset": 603979776,
       "length": 16777216,
-      "hash": "sha256-3cbf88f29b6ba589f0220dd458940352be4ae942c5b1e16a34a9db9ceacbef8d",
+      "hash": "sha256-c186e27a39f4f333fdbe55c56ffa8404d3ea91ffa9b4fe02994787a26b9c8fbe",
       "zipPartIndex": 36
     },
     {
@@ -11269,7 +11461,7 @@
       "size": 16777216,
       "offset": 620756992,
       "length": 16777216,
-      "hash": "sha256-065bfe4d91726309ab7f10816139fb0d4348827548108e326aacb425d51d496d",
+      "hash": "sha256-1286d866512acb6fecd0b6817dd795673953b74ea910d1b25a4a9ea4739725a0",
       "zipPartIndex": 37
     },
     {
@@ -11278,7 +11470,7 @@
       "size": 16777216,
       "offset": 637534208,
       "length": 16777216,
-      "hash": "sha256-c085f4b627afd4809dd665708e2d968fd07e827c3daec7a2425754f0b698899c",
+      "hash": "sha256-78c6880fba149bb3fbdd51012f5fa1c2b6ce23ce4d183f9cbe7effd4075faca3",
       "zipPartIndex": 38
     },
     {
@@ -11287,7 +11479,7 @@
       "size": 16777216,
       "offset": 654311424,
       "length": 16777216,
-      "hash": "sha256-745310fca8cb58e5cc29debd44794d600f64b8f79246d82f97db6ad08c67ffca",
+      "hash": "sha256-6242667975cf82d02b6648e4a545a9af9a19fa810ff3f4d063a21669d645b1b4",
       "zipPartIndex": 39
     },
     {
@@ -11296,7 +11488,7 @@
       "size": 16777216,
       "offset": 671088640,
       "length": 16777216,
-      "hash": "sha256-08501cb0600f7a209240e56aae5a05b34e13e021c7bd1835681db70a47595c63",
+      "hash": "sha256-794df6abe5db929e1b3df554da2e4f434f5e2dc9c17b427d30e9e44fdd2f733f",
       "zipPartIndex": 40
     },
     {
@@ -11305,7 +11497,7 @@
       "size": 16777216,
       "offset": 687865856,
       "length": 16777216,
-      "hash": "sha256-69320e6742205c68c197c5a808b98a55c410843fb094ad253ac4eccc9ae83a82",
+      "hash": "sha256-b891ebbb01ccb4e705c34e129659c279d9eca2116f5793dc71f8a34a70e33240",
       "zipPartIndex": 41
     },
     {
@@ -11314,7 +11506,7 @@
       "size": 16777216,
       "offset": 704643072,
       "length": 16777216,
-      "hash": "sha256-c6d256c2b3b9c9fa404ee8a626854c752c9c075151d3735908876bc8549dac2c",
+      "hash": "sha256-9d482b94f2a30b1b5ef0e115e3ee1b6ef604d8d14841eb062a840c6612df1cfb",
       "zipPartIndex": 42
     },
     {
@@ -11323,7 +11515,7 @@
       "size": 16777216,
       "offset": 721420288,
       "length": 16777216,
-      "hash": "sha256-8b7eed1072b20d48ad2e8b0f27398be096c9ff250eb806b5adb673cc297537f2",
+      "hash": "sha256-51375fa1e28901cba102b3c3448d18dac26694e7edd6ba38ad564d1080acd851",
       "zipPartIndex": 43
     },
     {
@@ -11332,7 +11524,7 @@
       "size": 16777216,
       "offset": 738197504,
       "length": 16777216,
-      "hash": "sha256-3bad764acd64f139d9c3bbb71f858091a5db8a3a421bcf4737af7de1fe843424",
+      "hash": "sha256-2022ee913d8fc5a40114845d069e109d838cedd83b083d410697df185ee32539",
       "zipPartIndex": 44
     },
     {
@@ -11341,17 +11533,44 @@
       "size": 16777216,
       "offset": 754974720,
       "length": 16777216,
-      "hash": "sha256-65927a7158d1ae49c1cb5f410e4155f830ef8247b3eddcf5ba294cec415447ce",
+      "hash": "sha256-34f58446b9eae18bf12cdaba5522dd5bfb1e479e2b337f029b07f3cca7163292",
       "zipPartIndex": 45
     },
     {
       "sliceId": "0047",
       "fileName": "data_0046.bin",
-      "size": 2626925,
+      "size": 16777216,
       "offset": 771751936,
-      "length": 2626925,
-      "hash": "sha256-aceb5412468eafafad00f23ecde182fb5d4a42fe7d580529af9192e0e9a04cac",
+      "length": 16777216,
+      "hash": "sha256-638baee18d01eca21075c1a2d32ca2243d9c7741e1f0ad03922c56440eaa1e88",
       "zipPartIndex": 46
+    },
+    {
+      "sliceId": "0048",
+      "fileName": "data_0047.bin",
+      "size": 16777216,
+      "offset": 788529152,
+      "length": 16777216,
+      "hash": "sha256-032fb14f23aa7416e948fe77fcb4f1c3a88a894eac058e4fdd97477593cb3a68",
+      "zipPartIndex": 47
+    },
+    {
+      "sliceId": "0049",
+      "fileName": "data_0048.bin",
+      "size": 16777216,
+      "offset": 805306368,
+      "length": 16777216,
+      "hash": "sha256-38fd6d39470db6186498636056f90440405f388aa764a1b05d1e67126db2f533",
+      "zipPartIndex": 48
+    },
+    {
+      "sliceId": "0050",
+      "fileName": "data_0049.bin",
+      "size": 6964016,
+      "offset": 822083584,
+      "length": 6964016,
+      "hash": "sha256-6298f2ddce26c0c916fb9ee4093617d94bcbeba2ba83cebec211f49a26f2a28d",
+      "zipPartIndex": 49
     }
   ]
 }
